@@ -1,0 +1,22 @@
+# --- Clock & Reset ---
+# iCESugar v1.5 onboard clock (12 MHz)
+set_io clk          35
+
+# --- On-board RGB LED ---
+# iCESugar v1.5 memiliki on-board RGB LED pada pin berikut:
+set_io oLED[0]      47  # Red LED
+set_io oLED[1]      2  # Yellow LED
+set_io oLED[2]      4  # Green LED
+
+# --- Jika menggunakan pin PMOD untuk tambahan Switch / LED Eksternal ---
+# Contoh pemetaan sebagian pin GPIO PMOD yang tersedia pada iCESugar v1.5:
+# set_io iSW[0]       43
+# set_io iSW[1]       38
+# set_io iSW[2]       34
+# set_io iSW[3]       31
+
+# --- TM1638 Interface (Modul External Display/Keypad) ---
+set_io tm_dio 6
+set_io tm_sclk 3
+set_io tm_stb 48
+
